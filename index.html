@@ -63,6 +63,9 @@
                 <a href="servicios.html#industria" class="btn-link">Ver detalles →</a>
             </div>
         </div>
+        <div style="text-align: center; margin-top: 3rem;">
+            <a href="galeria.html" class="btn btn-primary" style="text-decoration:none;">VER CATÁLOGO COMPLETO →</a>
+        </div>
     </section>
 
     <div class="carousel-wrapper">
@@ -187,12 +190,25 @@
     loadComponent('main-header', 'header.html');
     loadComponent('main-footer', 'footer.html');
 
+    // Intenta cargar los datos localmente (mismo sitio) y, si falla, desde GitHub
+    async function cargarDatos() {
+      const fuentes = [
+        'files_galeria/',
+        'https://raw.githubusercontent.com/argentex2000-byte/Argentex/main/files_galeria/'
+      ];
+      for (const base of fuentes) {
+        try {
+          const res = await fetch(base + 'datos.json');
+          if (res.ok) return { base, items: await res.json() };
+        } catch (e) { /* probar siguiente fuente */ }
+      }
+      throw new Error("No se pudo cargar el catálogo");
+    }
+
     // === LÓGICA DEL CARRUSEL ===
     (async function(){
-      const imgBase = `https://raw.githubusercontent.com/argentex2000-byte/Argentex/main/files_galeria/`;
       try {
-          const res = await fetch(imgBase + `datos.json`);
-          const items = await res.json();
+          const { base: imgBase, items } = await cargarDatos();
           const carouselTrack = document.getElementById('auto-carousel');
 
           items.forEach(item => {

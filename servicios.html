@@ -21,6 +21,10 @@
       <div class="carousel-track" id="auto-carousel"></div>
   </div>
 
+  <div style="text-align: center; margin: 2rem 0 3rem;">
+      <a href="galeria.html" class="btn btn-primary" style="text-decoration:none;">VER CATÁLOGO COMPLETO →</a>
+  </div>
+
   <main class="solutions-wrap">
     <div class="service-card" id="figuras">
         <div class="card-trigger" onclick="toggleCard(this)">
@@ -87,9 +91,11 @@
                   </tr>
               </thead>
               <tbody>
-                  <tr><td style="padding: 10px; border-bottom: 1px solid #eee;"><strong>PLA</strong></td><td>Deco, Prototipos</td><td>Estética / Rigidez</td></tr>
+                  <tr><td style="padding: 10px; border-bottom: 1px solid #eee;"><strong>PLA</strong></td><td>Deco, figuras, prototipos</td><td>Estética / Rigidez</td></tr>
                   <tr><td style="padding: 10px; border-bottom: 1px solid #eee;"><strong>PETG</strong></td><td>Repuestos, exterior</td><td>Impacto / UV</td></tr>
-                  <tr><td style="padding: 10px;"><strong>ABS</strong></td><td>Mecánica, calor</td><td>Térmica alta</td></tr>
+                  <tr><td style="padding: 10px; border-bottom: 1px solid #eee;"><strong>ABS</strong></td><td>Mecánica, calor</td><td>Térmica alta</td></tr>
+                  <tr><td style="padding: 10px; border-bottom: 1px solid #eee;"><strong>ASA</strong></td><td>Piezas a la intemperie</td><td>UV / Clima extremo</td></tr>
+                  <tr><td style="padding: 10px;"><strong>TPU</strong></td><td>Piezas flexibles, fundas</td><td>Elástico / Impacto</td></tr>
               </tbody>
           </table>
       </div>
@@ -98,6 +104,7 @@
   <footer id="main-footer"></footer>
 
   <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <button class="lb-close" aria-label="Cerrar" style="position:absolute; top:30px; right:30px; background:transparent; border:none; font-size:40px; cursor:pointer; color:#000;">✕</button>
     <img id="lb-img" class="lb-img" alt="Vista ampliada" onclick="event.stopPropagation()">
   </div>
 
@@ -113,6 +120,9 @@
     function closeLightbox() {
         document.getElementById('lightbox').classList.remove('open');
     }
+    document.addEventListener('keydown', (e) => {
+        if (e.key === "Escape") closeLightbox();
+    });
 
     async function loadComponent(id, file) {
       try {
@@ -123,30 +133,47 @@
     loadComponent('main-header', 'header.html');
     loadComponent('main-footer', 'footer.html');
 
+    // Intenta cargar los datos localmente (mismo sitio) y, si falla, desde GitHub
+    async function cargarDatos() {
+      const fuentes = [
+        'files_galeria/',
+        'https://raw.githubusercontent.com/argentex2000-byte/Argentex/main/files_galeria/'
+      ];
+      for (const base of fuentes) {
+        try {
+          const res = await fetch(base + 'datos.json');
+          if (res.ok) return { base, items: await res.json() };
+        } catch (e) { /* probar siguiente fuente */ }
+      }
+      throw new Error("No se pudo cargar el catálogo");
+    }
+
     // Lógica principal: Carga galería y arma el carrusel
     (async function(){
-      const imgBase = `https://raw.githubusercontent.com/argentex2000-byte/Argentex/main/files_galeria/`;
       try {
-          const res = await fetch(imgBase + `datos.json`);
-          const items = await res.json();
-          
+          const { base: imgBase, items } = await cargarDatos();
+
           const carouselTrack = document.getElementById('auto-carousel');
-          
+
           items.forEach(item => {
-              // 1. Clasificación para las grillas de servicios
-              let targetGrid = 'grid-deco';
-              const txt = (item.Título + " " + (item.Descripción || "")).toLowerCase();
-              
-              if(txt.match(/repuesto|engranaje|pieza|tecnico|industrial|soporte/)) targetGrid = 'grid-industria';
-              else if (txt.match(/llavero|logo|souvenir|empresa|lote/)) targetGrid = 'grid-empresas';
-              else if (txt.match(/dragon|dragón|articulado|figura|busto|coleccion|maradona|messi|pokemon/)) targetGrid = 'grid-figuras';
+              // 1. Clasificación por categoría explícita (con regex de respaldo)
+              let cat = item.Categoria;
+              if (!cat) {
+                  const txt = (item.Título + " " + (item.Descripción || "")).toLowerCase();
+                  if(txt.match(/repuesto|engranaje|pieza|tecnico|industrial/)) cat = 'industria';
+                  else if (txt.match(/llavero|logo|souvenir|empresa|lote/)) cat = 'empresas';
+                  else if (txt.match(/dragon|dragón|articulado|figura|busto|coleccion|maradona|messi|pokemon/)) cat = 'figuras';
+                  else cat = 'deco';
+              }
+              const targetGrid = 'grid-' + cat;
 
               // 2. Crear tarjeta en la grilla
               const card = document.createElement('div');
               card.className = 'project-card';
               card.style.cursor = 'pointer'; // Indicador visual de click
-              card.innerHTML = `<div class="img-box"><img src="${imgBase + item.Archivo}" loading="lazy"></div><div class="card-meta"><h4>${item.Título}</h4></div>`;
-              
+              const precio = item.Precio ? `<span style="color: var(--brand-orange, #FF9929); font-weight:700;"> · ${item.Precio}</span>` : '';
+              card.innerHTML = `<div class="img-box"><img src="${imgBase + item.Archivo}" loading="lazy" alt="${item.Título}"></div><div class="card-meta"><h4>${item.Título}${precio}</h4></div>`;
+
               // Click abre Lightbox
               card.onclick = (e) => {
                   e.stopPropagation();
@@ -166,7 +193,16 @@
               carouselTrack.appendChild(cItem);
           });
 
-          // 4. Duplicar elementos para efecto infinito suave
+          // 4. Mensaje en categorías sin proyectos cargados (trabajos a pedido)
+          document.querySelectorAll('.mini-grid').forEach(grid => {
+              if (!grid.children.length) {
+                  grid.innerHTML = `<p style="grid-column:1/-1; color:#777; font-size:0.9rem;">
+                      Trabajos 100% a pedido. <a href="https://wa.me/541171274479" target="_blank" rel="noopener" style="color: var(--brand-cyan, #3FB5F7); font-weight:600;">Contanos qué necesitás por WhatsApp →</a>
+                  </p>`;
+              }
+          });
+
+          // 5. Duplicar elementos para efecto infinito suave
           const originalItems = Array.from(carouselTrack.children);
           originalItems.forEach(child => {
              const clone = child.cloneNode(true);
