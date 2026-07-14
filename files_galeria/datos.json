@@ -2,6 +2,7 @@
   {
     "Archivo": "1.png",
     "Título": "Homero y Bart Simpson",
+    "Categoria": "figuras",
     "Descripción": "Figura decorativa pintada a mano con gran detalle.",
     "Color": "Varios",
     "Material": "PLA",
@@ -12,32 +13,162 @@
     }
   },
   {
-    "Archivo": "2.png",
-    "Título": "Portacelular",
-    "Descripción": "Soporte de escritorio estable y minimalista para smartphone.",
-    "Color": "Blanco (a elegir)",
+    "Archivo": "13.png",
+    "Título": "Busto Maradona",
+    "Categoria": "figuras",
+    "Descripción": "Homenaje al 10 con alto nivel de realismo.",
+    "Color": "Beige (a elegir)",
     "Material": "PLA",
     "Dimensiones": {
-      "Largo": "3 cm",
-      "Ancho": "8 cm",
-      "Alto": "5 cm"
+      "Largo": "2 cm",
+      "Ancho": "5 cm",
+      "Alto": "8 cm"
     }
   },
   {
-    "Archivo": "3.png",
-    "Título": "Portacelular plegable",
-    "Descripción": "Diseño compacto y portátil. Se puede personalizar con logo.",
-    "Color": "Blanco (a elegir)",
+    "Archivo": "dragon-articulado.webp",
+    "Título": "Dragón Articulado",
+    "Categoria": "figuras",
+    "Descripción": "Dragón flexible impreso en una sola pieza, con articulaciones que se mueven de verdad.",
+    "Color": "Varios (a elegir)",
     "Material": "PLA",
-    "Dimensiones": {
-      "Largo": "10 cm",
-      "Ancho": "0.2 cm",
-      "Alto": "2 cm"
-    }
+    "Precio": "$10.000",
+    "URL": "https://argentexproductos.mitiendanube.com/productos/dragon-articulado/"
+  },
+  {
+    "Archivo": "dragon-con-alas.webp",
+    "Título": "Dragón con Alas",
+    "Categoria": "figuras",
+    "Descripción": "Dragón articulado con alas desplegadas. Un clásico de colección.",
+    "Color": "Varios (a elegir)",
+    "Material": "PLA",
+    "Precio": "$10.000",
+    "URL": "https://argentexproductos.mitiendanube.com/productos/dragon-con-alas/"
+  },
+  {
+    "Archivo": "mini-dragon-articulado.webp",
+    "Título": "Mini Dragón Articulado",
+    "Categoria": "figuras",
+    "Descripción": "Versión compacta del dragón articulado, ideal para escritorio o regalo.",
+    "Color": "Varios (a elegir)",
+    "Material": "PLA",
+    "Precio": "$5.000",
+    "URL": "https://argentexproductos.mitiendanube.com/productos/mini-dragon-articulado/"
+  },
+  {
+    "Archivo": "chimuelo-articulado-grande.webp",
+    "Título": "Chimuelo Articulado Grande",
+    "Categoria": "figuras",
+    "Descripción": "El furia nocturna en tamaño grande, totalmente articulado.",
+    "Color": "Negro (a elegir)",
+    "Material": "PLA",
+    "Precio": "$5.000",
+    "URL": "https://argentexproductos.mitiendanube.com/productos/chimuelo-articulado-grande/"
+  },
+  {
+    "Archivo": "chimuelo-joven.webp",
+    "Título": "Chimuelo Joven",
+    "Categoria": "figuras",
+    "Descripción": "Versión intermedia de Chimuelo, articulado y flexible.",
+    "Color": "Negro (a elegir)",
+    "Material": "PLA",
+    "Precio": "$4.600",
+    "URL": "https://argentexproductos.mitiendanube.com/productos/chimuelo-joven/"
+  },
+  {
+    "Archivo": "chimuelo-chico.webp",
+    "Título": "Chimuelo Chico",
+    "Categoria": "figuras",
+    "Descripción": "Chimuelo bebé articulado, tierno y coleccionable.",
+    "Color": "Negro (a elegir)",
+    "Material": "PLA",
+    "Precio": "$3.000",
+    "URL": "https://argentexproductos.mitiendanube.com/productos/chimuelo-chico/"
+  },
+  {
+    "Archivo": "dino-trex-articulado.webp",
+    "Título": "Dino T-REX Articulado",
+    "Categoria": "figuras",
+    "Descripción": "El rey de los dinosaurios con cuerpo flexible articulado.",
+    "Color": "Varios (a elegir)",
+    "Material": "PLA",
+    "Precio": "$6.299",
+    "URL": "https://argentexproductos.mitiendanube.com/productos/dino-trex-articulado/"
+  },
+  {
+    "Archivo": "cobra-articulada.webp",
+    "Título": "Cobra Articulada",
+    "Categoria": "figuras",
+    "Descripción": "Serpiente articulada de movimiento realista, impresa en una pieza.",
+    "Color": "Varios (a elegir)",
+    "Material": "PLA",
+    "Precio": "$8.000",
+    "URL": "https://argentexproductos.mitiendanube.com/productos/cobra-articulada/"
+  },
+  {
+    "Archivo": "camaleon-articulado.webp",
+    "Título": "Camaleón Articulado",
+    "Categoria": "figuras",
+    "Descripción": "Camaleón flexible con cola enrollable y colores vibrantes.",
+    "Color": "Varios (a elegir)",
+    "Material": "PLA",
+    "Precio": "$3.000",
+    "URL": "https://argentexproductos.mitiendanube.com/productos/camaleon-articulado/"
+  },
+  {
+    "Archivo": "lagartija-articulada.webp",
+    "Título": "Lagartija Articulada",
+    "Categoria": "figuras",
+    "Descripción": "Lagartija flexible de movimiento natural. Un fidget único.",
+    "Color": "Varios (a elegir)",
+    "Material": "PLA",
+    "Precio": "$6.000",
+    "URL": "https://argentexproductos.mitiendanube.com/productos/lagartija-articulada/"
+  },
+  {
+    "Archivo": "cangrepuno-articulado.webp",
+    "Título": "Cangrepuño Articulado",
+    "Categoria": "figuras",
+    "Descripción": "Divertido cangrejo articulado con pinzas móviles.",
+    "Color": "Varios (a elegir)",
+    "Material": "PLA",
+    "Precio": "$2.000",
+    "URL": "https://argentexproductos.mitiendanube.com/productos/cangrepuno-articulado/"
+  },
+  {
+    "Archivo": "gatito.webp",
+    "Título": "Gatito",
+    "Categoria": "figuras",
+    "Descripción": "Figura de gatito minimalista, ideal para regalar.",
+    "Color": "Varios (a elegir)",
+    "Material": "PLA",
+    "Precio": "$1.500",
+    "URL": "https://argentexproductos.mitiendanube.com/productos/gatito/"
+  },
+  {
+    "Archivo": "gatito-articulado-acostado.webp",
+    "Título": "Gatito Articulado Acostado",
+    "Categoria": "figuras",
+    "Descripción": "Gatito flexible y articulado en pose relajada.",
+    "Color": "Varios (a elegir)",
+    "Material": "PLA",
+    "Precio": "$1.599",
+    "URL": "https://argentexproductos.mitiendanube.com/productos/gatito-articulado-acostado/"
+  },
+  {
+    "Archivo": "omnitorrinco-articulado.webp",
+    "Título": "Ornitorrinco Articulado",
+    "Categoria": "figuras",
+    "Descripción": "Simpático ornitorrinco con cuerpo articulado flexible.",
+    "Color": "Varios (a elegir)",
+    "Material": "PLA",
+    "Precio": "$4.499",
+    "URL": "https://argentexproductos.mitiendanube.com/productos/omnitorrinco-articulado/"
   },
   {
     "Archivo": "4.png",
     "Título": "San Miguel Arcángel",
+    "Categoria": "figuras",
     "Descripción": "Figura religiosa detallada, ideal para altares o decoración.",
     "Color": "Blanco (a elegir)",
     "Material": "PLA",
@@ -48,8 +179,60 @@
     }
   },
   {
+    "Archivo": "12.png",
+    "Título": "Virgen María",
+    "Categoria": "figuras",
+    "Descripción": "Estatua con acabado suave y pliegues detallados.",
+    "Color": "Blanco (a elegir)",
+    "Material": "PLA",
+    "Dimensiones": {
+      "Largo": "10 cm",
+      "Ancho": "10 cm",
+      "Alto": "20 cm"
+    }
+  },
+  {
+    "Archivo": "11.png",
+    "Título": "Pesebre",
+    "Categoria": "figuras",
+    "Descripción": "Conjunto estilizado de la Sagrada Familia.",
+    "Color": "Blanco (a elegir)",
+    "Material": "PLA",
+    "Dimensiones": {
+      "Largo": "10 cm",
+      "Ancho": "10 cm",
+      "Alto": "15 cm"
+    }
+  },
+  {
+    "Archivo": "6.png",
+    "Título": "Lámpara Grogu",
+    "Categoria": "deco",
+    "Descripción": "Litofanía de Star Wars con lámpara E27 intercambiable.",
+    "Color": "Blanco",
+    "Material": "PLA",
+    "Precio": "$25.000",
+    "URL": "https://argentexproductos.mitiendanube.com/productos/lampara-grogu/",
+    "Dimensiones": {
+      "Largo": "7.5 cm",
+      "Ancho": "7.5 cm",
+      "Alto": "15 cm"
+    }
+  },
+  {
+    "Archivo": "lampara-totoro.webp",
+    "Título": "Lámpara Totoro",
+    "Categoria": "deco",
+    "Descripción": "Litofanía de Totoro con luz cálida. Ideal como velador o para regalar.",
+    "Color": "Blanco",
+    "Material": "PLA",
+    "Precio": "$25.000",
+    "URL": "https://argentexproductos.mitiendanube.com/productos/lampara-totoro/"
+  },
+  {
     "Archivo": "5.png",
     "Título": "Saturno",
+    "Categoria": "deco",
     "Descripción": "Lámpara decorativa con iluminación LED a pilas.",
     "Color": "Blanco (a elegir)",
     "Material": "PLA",
@@ -60,23 +243,14 @@
     }
   },
   {
-    "Archivo": "6.png",
-    "Título": "Lámpara Grogu",
-    "Descripción": "Litofanía de Star Wars con lámpara E27 intercambiable.",
-    "Color": "Blanco",
-    "Material": "PLA",
-    "Dimensiones": {
-      "Largo": "7.5 cm",
-      "Ancho": "7.5 cm",
-      "Alto": "15 cm"
-    }
-  },
-  {
     "Archivo": "7.png",
-    "Título": "Maceta Sentada",
+    "Título": "Maceta Robert",
+    "Categoria": "deco",
     "Descripción": "Diseño moderno tipo 'Robert Plant'. Ideal para suculentas.",
     "Color": "Negro (a elegir)",
     "Material": "PLA",
+    "Precio": "$8.000",
+    "URL": "https://argentexproductos.mitiendanube.com/productos/maceta-robert/",
     "Dimensiones": {
       "Largo": "10 cm",
       "Ancho": "10 cm",
@@ -85,10 +259,13 @@
   },
   {
     "Archivo": "8.png",
-    "Título": "Maceta Gatito",
+    "Título": "Maceta Michi",
+    "Categoria": "deco",
     "Descripción": "Maceta temática con silueta de gato minimalista.",
     "Color": "Negro (a elegir)",
     "Material": "PLA",
+    "Precio": "$8.000",
+    "URL": "https://argentexproductos.mitiendanube.com/productos/maceta-michi/",
     "Dimensiones": {
       "Largo": "10 cm",
       "Ancho": "10 cm",
@@ -98,6 +275,7 @@
   {
     "Archivo": "9.png",
     "Título": "Maceta Recostada",
+    "Categoria": "deco",
     "Descripción": "Variante de diseño relajado para decoración de interiores.",
     "Color": "Negro (a elegir)",
     "Material": "PLA",
@@ -109,7 +287,8 @@
   },
   {
     "Archivo": "10.png",
-    "Título": "Maceta Varias",
+    "Título": "Macetas Varias",
+    "Categoria": "deco",
     "Descripción": "Colección de formas geométricas y orgánicas.",
     "Color": "Negro (a elegir)",
     "Material": "PLA",
@@ -120,39 +299,73 @@
     }
   },
   {
-    "Archivo": "11.png",
-    "Título": "Pesebre",
-    "Descripción": "Conjunto estilizado de la Sagrada Familia.",
-    "Color": "Blanco (a elegir)",
+    "Archivo": "maceta-tronquito.webp",
+    "Título": "Maceta Tronquito",
+    "Categoria": "deco",
+    "Descripción": "Maceta con textura de madera en espiral. Perfecta para suculentas.",
+    "Color": "Madera (a elegir)",
     "Material": "PLA",
-    "Dimensiones": {
-      "Largo": "10 cm",
-      "Ancho": "10 cm",
-      "Alto": "15 cm"
-    }
+    "Precio": "$8.000",
+    "URL": "https://argentexproductos.mitiendanube.com/productos/maceta-tronquito/"
   },
   {
-    "Archivo": "12.png",
-    "Título": "Virgen María",
-    "Descripción": "Estatua con acabado suave y pliegues detallados.",
-    "Color": "Blanco (a elegir)",
+    "Archivo": "maceta-rulo.webp",
+    "Título": "Maceta Rulo",
+    "Categoria": "deco",
+    "Descripción": "Maceta con ondas en espiral y acabado símil madera.",
+    "Color": "Madera (a elegir)",
     "Material": "PLA",
-    "Dimensiones": {
-      "Largo": "10 cm",
-      "Ancho": "10 cm",
-      "Alto": "20 cm"
-    }
+    "Precio": "$8.000",
+    "URL": "https://argentexproductos.mitiendanube.com/productos/maceta-rulo/"
   },
   {
-    "Archivo": "13.png",
-    "Título": "Busto Maradona",
-    "Descripción": "Homenaje al 10 con alto nivel de realismo.",
+    "Archivo": "maceta-rok.webp",
+    "Título": "Maceta Rok",
+    "Categoria": "deco",
+    "Descripción": "Maceta geométrica facetada estilo low-poly. Diseño moderno.",
+    "Color": "Negro (a elegir)",
+    "Material": "PLA",
+    "Precio": "$8.000",
+    "URL": "https://argentexproductos.mitiendanube.com/productos/maceta-rok/"
+  },
+  {
+    "Archivo": "maceta-agata.webp",
+    "Título": "Maceta Agata",
+    "Categoria": "deco",
+    "Descripción": "Maceta geométrica baja de diseño minimalista.",
     "Color": "Beige (a elegir)",
     "Material": "PLA",
+    "Precio": "$6.000",
+    "URL": "https://argentexproductos.mitiendanube.com/productos/maceta-agata/"
+  },
+  {
+    "Archivo": "2.png",
+    "Título": "Portacelular Fijo",
+    "Categoria": "empresas",
+    "Descripción": "Soporte de escritorio estable y minimalista para smartphone. Personalizable con tu logo.",
+    "Color": "Blanco (a elegir)",
+    "Material": "PLA",
+    "Precio": "$1.499",
+    "URL": "https://argentexproductos.mitiendanube.com/productos/portacelular-fijo/",
     "Dimensiones": {
-      "Largo": "2 cm",
-      "Ancho": "5 cm",
-      "Alto": "8 cm"
+      "Largo": "3 cm",
+      "Ancho": "8 cm",
+      "Alto": "5 cm"
+    }
+  },
+  {
+    "Archivo": "3.png",
+    "Título": "Portacelular Plegable",
+    "Categoria": "empresas",
+    "Descripción": "Diseño compacto y portátil. Se puede personalizar con tu logo.",
+    "Color": "Blanco (a elegir)",
+    "Material": "PLA",
+    "Precio": "$1.199",
+    "URL": "https://argentexproductos.mitiendanube.com/productos/portacelular-plegable-personalizable/",
+    "Dimensiones": {
+      "Largo": "10 cm",
+      "Ancho": "0.2 cm",
+      "Alto": "2 cm"
     }
   }
 ]
