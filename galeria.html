@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Catálogo de Productos | ARGENTEX 3D</title>
-  <meta name="description" content="Catálogo completo de productos Argentex 3D: figuras articuladas, macetas, lámparas litofanía y accesorios personalizados impresos en 3D.">
+  <title>Catálogo y Precios | ARGENTEX 3D - Impresión 3D</title>
+  <meta name="description" content="Catálogo con precios de Argentex 3D: dragones y figuras articuladas, macetas, lámparas litofanía y accesorios personalizados. Envío gratis en la tienda online.">
   <link rel="icon" type="image/png" href="favicon.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,6 +35,109 @@
     }
 
     .gallery-head p { color: #666; font-size: 1.1rem; }
+
+    /* === FRANJA DE PROMOS === */
+    .promo-strip {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.6rem 2rem;
+        background: #111;
+        color: #fff;
+        border-radius: 10px;
+        padding: 12px 18px;
+        margin-bottom: 2.5rem;
+        font-family: 'Montserrat', sans-serif;
+        font-size: 0.85rem;
+    }
+
+    .promo-strip span { display: flex; align-items: center; gap: 8px; }
+    .promo-strip i { color: var(--brand-orange, #FF9929); }
+
+    /* === BUSCADOR Y ORDEN === */
+    .controls-row {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.8rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .search-box {
+        flex: 1;
+        max-width: 340px;
+        min-width: 220px;
+        position: relative;
+    }
+
+    .search-box i {
+        position: absolute;
+        left: 14px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #aaa;
+        font-size: 0.85rem;
+    }
+
+    .search-box input {
+        width: 100%;
+        padding: 10px 14px 10px 38px;
+        border: 1px solid #ddd;
+        border-radius: 30px;
+        font-family: 'Montserrat', sans-serif;
+        font-size: 0.9rem;
+        outline: none;
+        transition: border-color 0.3s;
+    }
+
+    .search-box input:focus { border-color: var(--brand-cyan, #3FB5F7); }
+
+    .sort-select {
+        padding: 10px 14px;
+        border: 1px solid #ddd;
+        border-radius: 30px;
+        font-family: 'Montserrat', sans-serif;
+        font-size: 0.85rem;
+        color: #555;
+        background: #fff;
+        cursor: pointer;
+        outline: none;
+    }
+
+    /* === CTA PEDIDOS PERSONALIZADOS === */
+    .custom-cta {
+        margin-top: 4rem;
+        background: #111;
+        border-radius: 14px;
+        padding: 3rem 2rem;
+        text-align: center;
+        color: #fff;
+    }
+
+    .custom-cta h2 {
+        font-family: 'Michroma', sans-serif;
+        font-size: 1.2rem;
+        color: var(--brand-cyan, #3FB5F7);
+        margin-bottom: 1rem;
+    }
+
+    .custom-cta p { color: #ccc; margin-bottom: 1.8rem; font-size: 0.95rem; }
+
+    .custom-cta a {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        background: #25D366;
+        color: #fff;
+        text-decoration: none;
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 700;
+        padding: 13px 28px;
+        border-radius: 30px;
+        transition: all 0.3s ease;
+    }
+
+    .custom-cta a:hover { transform: translateY(-3px); box-shadow: 0 10px 25px rgba(37, 211, 102, 0.35); }
 
     /* === FILTROS POR CATEGORÍA === */
     .filter-bar {
@@ -284,6 +387,12 @@
       <p>Figuras articuladas, deco, lámparas y accesorios impresos en 3D.</p>
     </div>
 
+    <div class="promo-strip">
+      <span><i class="fas fa-truck"></i> Envío gratis en la tienda online</span>
+      <span><i class="fas fa-tags"></i> 10% OFF pagando por transferencia</span>
+      <span><i class="far fa-credit-card"></i> Tarjeta, transferencia o billetera virtual</span>
+    </div>
+
     <div class="filter-bar" id="filter-bar">
       <button class="filter-btn active" data-cat="todos">Todos</button>
       <button class="filter-btn" data-cat="figuras">Figuras</button>
@@ -291,11 +400,32 @@
       <button class="filter-btn" data-cat="empresas">Empresas</button>
     </div>
 
+    <div class="controls-row">
+      <div class="search-box">
+        <i class="fas fa-search"></i>
+        <input type="search" id="search-input" placeholder="Buscar producto... (dragón, maceta, lámpara)" aria-label="Buscar producto">
+      </div>
+      <select class="sort-select" id="sort-select" aria-label="Ordenar productos">
+        <option value="destacados">Destacados</option>
+        <option value="precio-asc">Menor precio</option>
+        <option value="precio-desc">Mayor precio</option>
+        <option value="nombre">Nombre A-Z</option>
+      </select>
+    </div>
+
     <p class="results-count" id="results-count"></p>
 
     <div id="grid" class="gallery-grid">
       <p style="text-align: center; color: #888; grid-column: 1/-1;">Cargando productos...</p>
     </div>
+
+    <section class="custom-cta">
+      <h2>¿No encontrás lo que buscás?</h2>
+      <p>Imprimimos a pedido: figuras, repuestos, merchandising con tu logo y mucho más.<br>Mandanos una foto o tu archivo STL y te pasamos presupuesto hoy mismo.</p>
+      <a href="https://wa.me/541171274479?text=%C2%A1Hola%20Argentex!%20Quiero%20presupuestar%20una%20impresi%C3%B3n%20a%20pedido." target="_blank" rel="noopener">
+        <i class="fab fa-whatsapp"></i> Pedir presupuesto gratis
+      </a>
+    </section>
   </main>
 
   <footer id="main-footer"></footer>
@@ -341,6 +471,17 @@
     const WPP_NUMBER = "541171274479";
     let productos = [];
     let categoriaActiva = 'todos';
+    let textoBusqueda = '';
+    let ordenActivo = 'destacados';
+
+    // "$10.000" -> 10000 (sin precio va al final del orden)
+    function precioNum(p) {
+      return p.Precio ? parseInt(p.Precio.replace(/[^\d]/g, ''), 10) : Infinity;
+    }
+
+    function normalizar(s) {
+      return (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+    }
 
     // Intenta cargar los datos localmente (mismo sitio) y, si falla, desde GitHub
     async function cargarDatos() {
@@ -361,14 +502,38 @@
       const grid = document.getElementById('grid');
       grid.innerHTML = "";
 
-      const visibles = productos.filter(p =>
+      let visibles = productos.filter(p =>
         categoriaActiva === 'todos' || (p.Categoria || 'deco') === categoriaActiva
       );
+
+      if (textoBusqueda) {
+        const q = normalizar(textoBusqueda);
+        visibles = visibles.filter(p =>
+          normalizar(p.Título).includes(q) || normalizar(p.Descripción).includes(q)
+        );
+      }
+
+      if (ordenActivo === 'precio-asc') visibles = [...visibles].sort((a,b) => precioNum(a) - precioNum(b));
+      else if (ordenActivo === 'precio-desc') visibles = [...visibles].sort((a,b) => {
+        const pa = precioNum(a), pb = precioNum(b);
+        if (pa === Infinity && pb === Infinity) return 0;
+        return (pa === Infinity) - (pb === Infinity) || pb - pa;
+      });
+      else if (ordenActivo === 'nombre') visibles = [...visibles].sort((a,b) => a.Título.localeCompare(b.Título, 'es'));
 
       const nombresCat = { figuras: 'Figuras', deco: 'Deco & Hogar', empresas: 'Empresas', industria: 'Técnico' };
       document.getElementById('results-count').textContent =
         `${visibles.length} producto${visibles.length !== 1 ? 's' : ''}` +
         (categoriaActiva !== 'todos' ? ` en ${nombresCat[categoriaActiva] || categoriaActiva}` : '');
+
+      if (!visibles.length) {
+        grid.innerHTML = `<p style="text-align:center; color:#777; grid-column:1/-1; padding: 2rem 0;">
+            No encontramos productos para tu búsqueda, ¡pero lo imprimimos a pedido!
+            <a href="https://wa.me/${WPP_NUMBER}?text=${encodeURIComponent('¡Hola Argentex! Busco: ' + (textoBusqueda || 'un producto personalizado'))}"
+               target="_blank" rel="noopener" style="color: var(--brand-cyan, #3FB5F7); font-weight:700;">Consultanos por WhatsApp →</a>
+        </p>`;
+        return;
+      }
 
       visibles.forEach(prod => {
         const src = base + prod.Archivo;
@@ -442,6 +607,44 @@
               renderCatalogo(base);
             };
           });
+
+          // Buscador y orden
+          document.getElementById('search-input').addEventListener('input', (e) => {
+            textoBusqueda = e.target.value.trim();
+            renderCatalogo(base);
+          });
+          document.getElementById('sort-select').addEventListener('change', (e) => {
+            ordenActivo = e.target.value;
+            renderCatalogo(base);
+          });
+
+          // Datos estructurados (SEO): productos con precio para resultados enriquecidos
+          const ld = {
+            "@context": "https://schema.org",
+            "@type": "ItemList",
+            "name": "Catálogo de Productos Argentex 3D",
+            "itemListElement": items.filter(p => p.Precio && p.URL).map((p, i) => ({
+              "@type": "ListItem",
+              "position": i + 1,
+              "item": {
+                "@type": "Product",
+                "name": p.Título,
+                "description": p.Descripción,
+                "image": new URL(base + p.Archivo, location.href).href,
+                "offers": {
+                  "@type": "Offer",
+                  "url": p.URL,
+                  "priceCurrency": "ARS",
+                  "price": parseInt(p.Precio.replace(/[^\d]/g, ''), 10),
+                  "availability": "https://schema.org/InStock"
+                }
+              }
+            }))
+          };
+          const ldScript = document.createElement('script');
+          ldScript.type = 'application/ld+json';
+          ldScript.textContent = JSON.stringify(ld);
+          document.head.appendChild(ldScript);
       } catch (e) {
           console.error(e);
           grid.innerHTML = "<p style='text-align:center; color:red;'>Hubo un error al cargar el catálogo. Por favor intentá más tarde.</p>";
